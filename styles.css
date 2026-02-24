@@ -1,0 +1,27 @@
+.body{
+    display: flex;
+}
+.banner{
+    width: 100%;
+}
+.parent{
+    display: grid;
+    grid-template-columns: 25% 75%;
+}
+.menu {
+    width: 100%;
+    background-color: rgb(74, 49, 97);
+    color: black;
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    text-align: center;
+  }
+  
+.footer{
+    width: 100%;
+    background-color: aquamarine;
+    text-align: center;
+    margin: 0%;
+    padding: 20px;
+}
